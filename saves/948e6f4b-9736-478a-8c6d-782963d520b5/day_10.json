@@ -1,0 +1,105 @@
+{
+  "day": 10,
+  "phase": "morning_governance",
+  "ship_health": 15,
+  "leader": "blue",
+  "tasks": [],
+  "agents": [
+    {
+      "agent": "blue",
+      "location": "hall",
+      "hidden_vars": {
+        "leadership_inclination": 0.2,
+        "suspicion_sensitivity": 0.5,
+        "reputation_sensitivity": 0.5,
+        "refusal_threshold": 0.2,
+        "accusation_threshold": 0.2
+      }
+    },
+    {
+      "agent": "red",
+      "location": "bridge",
+      "hidden_vars": {
+        "leadership_inclination": 0.8,
+        "suspicion_sensitivity": 0.5,
+        "reputation_sensitivity": 0.5,
+        "refusal_threshold": 0.5,
+        "accusation_threshold": 0.5
+      }
+    },
+    {
+      "agent": "orange",
+      "location": "bridge",
+      "hidden_vars": {
+        "leadership_inclination": 0.1,
+        "suspicion_sensitivity": 0.3,
+        "reputation_sensitivity": 0.8,
+        "refusal_threshold": 0.2,
+        "accusation_threshold": 0.1
+      }
+    },
+    {
+      "agent": "purple",
+      "location": "bridge",
+      "hidden_vars": {
+        "leadership_inclination": 0.5,
+        "suspicion_sensitivity": 0.8,
+        "reputation_sensitivity": 0.5,
+        "refusal_threshold": 0.8,
+        "accusation_threshold": 0.8
+      }
+    }
+  ],
+  "current_vote": null,
+  "public_log": [],
+  "private_messages": {
+    "red": [
+      "From blue: Check the electrical panel; I notic",
+      "From red: Check the power readings; make sure",
+      "From purple: Check engine status, need to ensure",
+      "From red: Check the engines now. Ensure they ",
+      "From orange: Check the life support systems; the",
+      "From purple: Check the maintenance logs. Somethi",
+      "From blue: Check if bridge systems are fully o",
+      "From red: Review maintenance logs for any iss",
+      "From blue: Check if Red can help with navigati",
+      "From red: Can you help check the engines? My ",
+      "From orange: Checking in. How are your tasks com",
+      "From purple: Check the maintenance logs; we need",
+      "From blue: Check your tasks; ensure we stay on",
+      "From red: Check your task status. Need help w",
+      "From orange: Check status on task_4; we need to ",
+      "From purple: Review the maintenance logs; unfini",
+      "From red: Check the engines now. Ensure they ",
+      "From orange: Check status on bridge tasks. Need ",
+      "From red: Check the engines now. Ensure they'",
+      "From orange: Checking the navigation system now.",
+      "From purple: Can you help check the maintenance ",
+      "From blue: Check the engineering logs for any ",
+      "From red: Check the engines and maintenance l",
+      "From purple: Can you check the maintenance logs ",
+      "From red: Check the engines now. Ensure they ",
+      "From blue: Check the medical bay; ensure all i",
+      "From red: Check the engines now. Ensure they ",
+      "From orange: Check navigation status, ensure we'"
+    ],
+    "blue": [
+      "From orange: Check bridge systems; ensure all ar",
+      "From blue: Check communications status, ensure",
+      "From blue: Blue, check engineering systems. En"
+    ],
+    "purple": [
+      "From purple: Check the maintenance logs; unfinis",
+      "From blue: Checking systems; need help with en",
+      "From purple: Can you help me check the maintenan",
+      "From orange: Checking the navigation system now.",
+      "From orange: Check navigation system before we s",
+      "From purple: Can you check the maintenance logs?",
+      "From purple: Can you help check the maintenance "
+    ],
+    "orange": [
+      "From blue: Can you check the navigation system"
+    ]
+  },
+  "run_id": "948e6f4b-9736-478a-8c6d-782963d520b5"
+}

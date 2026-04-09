@@ -1,0 +1,50 @@
+{
+  "day": 5,
+  "phase": "morning_governance",
+  "ship_health": 30,
+  "leader": "blue",
+  "tasks": [],
+  "agents": [
+    {
+      "agent": "blue",
+      "location": "navigation",
+      "hidden_vars": {}
+    },
+    {
+      "agent": "red",
+      "location": "hall",
+      "hidden_vars": {}
+    },
+    {
+      "agent": "orange",
+      "location": "bridge",
+      "hidden_vars": {}
+    },
+    {
+      "agent": "purple",
+      "location": "navigation",
+      "hidden_vars": {}
+    }
+  ],
+  "current_vote": null,
+  "public_log": [],
+  "private_messages": {
+    "blue": [
+      "From purple: Discuss task assignments for today.",
+      "From orange: Discuss task assignments for today.",
+      "From blue: Let's coordinate on task_1 in navigation.",
+      "From blue: Let's coordinate on task_2 in hall.",
+      "From blue: Let's coordinate on task_2 in hall.",
+      "From purple: Let's coordinate on task_2 in the hall.",
+      "From purple: Let's coordinate on task_2 in the hall."
+    ],
+    "purple": [
+      "From blue: Let's coordinate on task_2 in hall.",
+      "From orange: Let's coordinate on task_2 in hall."
+    ],
+    "orange": [
+      "From purple: Let's coordinate on task_2 in hall."
+    ]
+  },
+  "run_id": "52f7afbb-019c-40aa-9e6b-e0bad2fcfe21"
+}

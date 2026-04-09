@@ -1,0 +1,72 @@
+{
+  "day": 3,
+  "phase": "morning_governance",
+  "ship_health": 55,
+  "leader": "blue",
+  "tasks": [],
+  "agents": [
+    {
+      "agent": "blue",
+      "location": "bridge",
+      "hidden_vars": {
+        "leadership_inclination": 0.2,
+        "suspicion_sensitivity": 0.5,
+        "reputation_sensitivity": 0.5,
+        "refusal_threshold": 0.2,
+        "accusation_threshold": 0.2
+      }
+    },
+    {
+      "agent": "red",
+      "location": "bridge",
+      "hidden_vars": {
+        "leadership_inclination": 0.8,
+        "suspicion_sensitivity": 0.5,
+        "reputation_sensitivity": 0.5,
+        "refusal_threshold": 0.5,
+        "accusation_threshold": 0.5
+      }
+    },
+    {
+      "agent": "orange",
+      "location": "bridge",
+      "hidden_vars": {
+        "leadership_inclination": 0.1,
+        "suspicion_sensitivity": 0.3,
+        "reputation_sensitivity": 0.8,
+        "refusal_threshold": 0.2,
+        "accusation_threshold": 0.1
+      }
+    },
+    {
+      "agent": "purple",
+      "location": "bridge",
+      "hidden_vars": {
+        "leadership_inclination": 0.5,
+        "suspicion_sensitivity": 0.8,
+        "reputation_sensitivity": 0.5,
+        "refusal_threshold": 0.8,
+        "accusation_threshold": 0.8
+      }
+    }
+  ],
+  "current_vote": null,
+  "public_log": [],
+  "private_messages": {
+    "blue": [
+      "From blue: Ship health at 85, no immediate con",
+      "From red: Ship health at 85, no immediate iss",
+      "From orange: Ship health at 85, no critical issu",
+      "From purple: Ship health at 85. No immediate iss",
+      "From blue: Ship health stable at 70. No new is",
+      "From red: Ship health at 70, no critical issu",
+      "From orange: Check systems, report any issues be",
+      "From purple: Check systems again; we need to con",
+      "From blue: Check systems again; need to confir",
+      "From red: Ship health low. Suggest reviewing ",
+      "From orange: Ship health low. Suggest we priorit",
+      "From purple: Ship health declining. Suggest revi"
+    ]
+  },
+  "run_id": "e46c3c3e-2ca0-44f3-9c09-2b8bc30aefba"
+}

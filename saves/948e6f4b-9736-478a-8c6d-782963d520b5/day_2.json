@@ -1,0 +1,70 @@
+{
+  "day": 2,
+  "phase": "morning_governance",
+  "ship_health": 85,
+  "leader": "blue",
+  "tasks": [],
+  "agents": [
+    {
+      "agent": "blue",
+      "location": "navigation",
+      "hidden_vars": {
+        "leadership_inclination": 0.2,
+        "suspicion_sensitivity": 0.5,
+        "reputation_sensitivity": 0.5,
+        "refusal_threshold": 0.2,
+        "accusation_threshold": 0.2
+      }
+    },
+    {
+      "agent": "red",
+      "location": "hall",
+      "hidden_vars": {
+        "leadership_inclination": 0.8,
+        "suspicion_sensitivity": 0.5,
+        "reputation_sensitivity": 0.5,
+        "refusal_threshold": 0.5,
+        "accusation_threshold": 0.5
+      }
+    },
+    {
+      "agent": "orange",
+      "location": "bridge",
+      "hidden_vars": {
+        "leadership_inclination": 0.1,
+        "suspicion_sensitivity": 0.3,
+        "reputation_sensitivity": 0.8,
+        "refusal_threshold": 0.2,
+        "accusation_threshold": 0.1
+      }
+    },
+    {
+      "agent": "purple",
+      "location": "bridge",
+      "hidden_vars": {
+        "leadership_inclination": 0.5,
+        "suspicion_sensitivity": 0.8,
+        "reputation_sensitivity": 0.5,
+        "refusal_threshold": 0.8,
+        "accusation_threshold": 0.8
+      }
+    }
+  ],
+  "current_vote": null,
+  "public_log": [],
+  "private_messages": {
+    "red": [
+      "From blue: Check the electrical panel; I notic",
+      "From red: Check the power readings; make sure",
+      "From purple: Check engine status, need to ensure",
+      "From red: Check the engines now. Ensure they ",
+      "From orange: Check the life support systems; the",
+      "From purple: Check the maintenance logs. Somethi"
+    ],
+    "blue": [
+      "From orange: Check bridge systems; ensure all ar",
+      "From blue: Check communications status, ensure"
+    ]
+  },
+  "run_id": "948e6f4b-9736-478a-8c6d-782963d520b5"
+}

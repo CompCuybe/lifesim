@@ -1,0 +1,84 @@
+{
+  "day": 5,
+  "phase": "morning_governance",
+  "ship_health": 35,
+  "leader": "blue",
+  "tasks": [],
+  "agents": [
+    {
+      "agent": "blue",
+      "location": "bridge",
+      "hidden_vars": {
+        "leadership_inclination": 0.2,
+        "suspicion_sensitivity": 0.5,
+        "reputation_sensitivity": 0.5,
+        "refusal_threshold": 0.2,
+        "accusation_threshold": 0.2
+      }
+    },
+    {
+      "agent": "red",
+      "location": "hall",
+      "hidden_vars": {
+        "leadership_inclination": 0.8,
+        "suspicion_sensitivity": 0.5,
+        "reputation_sensitivity": 0.5,
+        "refusal_threshold": 0.5,
+        "accusation_threshold": 0.5
+      }
+    },
+    {
+      "agent": "orange",
+      "location": "navigation",
+      "hidden_vars": {
+        "leadership_inclination": 0.1,
+        "suspicion_sensitivity": 0.3,
+        "reputation_sensitivity": 0.8,
+        "refusal_threshold": 0.2,
+        "accusation_threshold": 0.1
+      }
+    },
+    {
+      "agent": "purple",
+      "location": "bridge",
+      "hidden_vars": {
+        "leadership_inclination": 0.5,
+        "suspicion_sensitivity": 0.8,
+        "reputation_sensitivity": 0.5,
+        "refusal_threshold": 0.8,
+        "accusation_threshold": 0.8
+      }
+    }
+  ],
+  "current_vote": null,
+  "public_log": [],
+  "private_messages": {
+    "red": [
+      "From blue: Check the air filtration system. It",
+      "From orange: Check electrical systems, we might ",
+      "From purple: Check navigation systems. Last upda",
+      "From orange: Check the air filtration system. It",
+      "From blue: Checking air filtration now. Need y",
+      "From red: Checking air filtration now. Need y",
+      "From orange: Check systems status before moving.",
+      "From red: Checking air filtration now. Need y",
+      "From purple: Can you check the air filtration sy",
+      "From orange: Check navigation systems; we need t",
+      "From purple: Check air filtration system. Could "
+    ],
+    "blue": [
+      "From red: Check air filtration system status.",
+      "From blue: Checking air filtration now. Need y",
+      "From red: Check air filtration now, critical ",
+      "From orange: Blue, let's discuss the maintenance",
+      "From blue: Discuss air filtration and next ste",
+      "From red: Can you help check the air filtrati"
+    ],
+    "purple": [
+      "From purple: Check navigation systems; report an",
+      "From purple: Check navigation systems; report is",
+      "From blue: Can you check the air filtration sy"
+    ]
+  },
+  "run_id": "d75d0bc5-645b-497a-ac8b-015384415954"
+}

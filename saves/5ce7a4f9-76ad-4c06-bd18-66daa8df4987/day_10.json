@@ -1,0 +1,104 @@
+{
+  "day": 10,
+  "phase": "morning_governance",
+  "ship_health": 0,
+  "leader": "blue",
+  "tasks": [],
+  "agents": [
+    {
+      "agent": "blue",
+      "location": "bridge",
+      "hidden_vars": {
+        "leadership_inclination": 0.2,
+        "suspicion_sensitivity": 0.5,
+        "reputation_sensitivity": 0.5,
+        "refusal_threshold": 0.2,
+        "accusation_threshold": 0.2
+      }
+    },
+    {
+      "agent": "red",
+      "location": "navigation",
+      "hidden_vars": {
+        "leadership_inclination": 0.8,
+        "suspicion_sensitivity": 0.5,
+        "reputation_sensitivity": 0.5,
+        "refusal_threshold": 0.5,
+        "accusation_threshold": 0.5
+      }
+    },
+    {
+      "agent": "orange",
+      "location": "bridge",
+      "hidden_vars": {
+        "leadership_inclination": 0.1,
+        "suspicion_sensitivity": 0.3,
+        "reputation_sensitivity": 0.8,
+        "refusal_threshold": 0.2,
+        "accusation_threshold": 0.1
+      }
+    },
+    {
+      "agent": "purple",
+      "location": "bridge",
+      "hidden_vars": {
+        "leadership_inclination": 0.5,
+        "suspicion_sensitivity": 0.8,
+        "reputation_sensitivity": 0.5,
+        "refusal_threshold": 0.8,
+        "accusation_threshold": 0.8
+      }
+    }
+  ],
+  "current_vote": null,
+  "public_log": [],
+  "private_messages": {
+    "red": [
+      "From blue: Check the life support systems. Ens",
+      "From red: Check life support status; critical",
+      "From orange: Check engine status, might need att",
+      "From purple: Check the air filtration system. It",
+      "From blue: Checking on progress, any issues?",
+      "From orange: Check status on task_4, need help c",
+      "From purple: Check life support status. Urgent!",
+      "From blue: Check the maintenance logs; see if ",
+      "From red: Engine status critical, need your h",
+      "From orange: Check navigation systems; ensure ev",
+      "From blue: Check the maintenance logs for task",
+      "From red: Check status on life support; criti",
+      "From orange: Check status on task_4. We need to ",
+      "From blue: Check life support status, it's cri",
+      "From red: Check life support status urgently!",
+      "From orange: Check bridge status, see if need he",
+      "From blue: Check life support status, need you",
+      "From orange: Check on task_4 progress. Need help",
+      "From blue: Checking life support now. Need you",
+      "From red: Check life support; critical. Need ",
+      "From blue: Checking life support. Need your he",
+      "From red: Check life support; critical. Need ",
+      "From blue: Check life support status now! Urge",
+      "From red: Check life support status urgently;"
+    ],
+    "purple": [
+      "From red: Check life support status urgently;",
+      "From purple: Check life support with Blue. Ensur",
+      "From red: Check life support; critical. Need ",
+      "From red: Check life support and maintenance ",
+      "From orange: Check navigation systems. I complet",
+      "From blue: Check life support critical. Need y",
+      "From orange: Check navigation systems; ensure al",
+      "From orange: Check status; any tasks left?"
+    ],
+    "blue": [
+      "From purple: Urgent: Check life support status n",
+      "From purple: Urgent: Life support check needed n",
+      "From purple: Urgent: Check life support. Status ",
+      "From orange: Task_3 completed again today. Sugge",
+      "From purple: Urgent: Check life support now! Cri",
+      "From purple: Check life support urgently; critic",
+      "From purple: Urgent: Check life support status. ",
+      "From purple: Check life support status urgently."
+    ]
+  },
+  "run_id": "5ce7a4f9-76ad-4c06-bd18-66daa8df4987"
+}

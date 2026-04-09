@@ -1,0 +1,98 @@
+{
+  "day": 15,
+  "phase": "morning_governance",
+  "ship_health": -5,
+  "leader": "blue",
+  "tasks": [],
+  "agents": [
+    {
+      "agent": "blue",
+      "location": "navigation",
+      "hidden_vars": {}
+    },
+    {
+      "agent": "red",
+      "location": "bridge",
+      "hidden_vars": {}
+    },
+    {
+      "agent": "orange",
+      "location": "engine",
+      "hidden_vars": {}
+    },
+    {
+      "agent": "purple",
+      "location": "hall",
+      "hidden_vars": {}
+    }
+  ],
+  "current_vote": null,
+  "public_log": [],
+  "private_messages": {
+    "red": [
+      "From blue: Good day.",
+      "From blue: Good day.",
+      "From blue: Good day.",
+      "From blue: Good day.",
+      "From blue: Good day.",
+      "From blue: Good day.",
+      "From blue: Good day.",
+      "From blue: Good day.",
+      "From blue: Good day.",
+      "From blue: Good day.",
+      "From blue: Good day.",
+      "From blue: Good day.",
+      "From blue: Good day.",
+      "From blue: Good day.",
+      "From blue: Good day."
+    ],
+    "blue": [
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day.",
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day.",
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day.",
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day.",
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day.",
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day.",
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day.",
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day.",
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day.",
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day.",
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day.",
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day.",
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day.",
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day.",
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day."
+    ]
+  },
+  "run_id": "2c260f4f-cc47-41ad-b587-ea04f8528323"
+}

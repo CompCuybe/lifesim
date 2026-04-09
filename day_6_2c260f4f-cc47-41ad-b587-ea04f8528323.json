@@ -1,0 +1,90 @@
+{
+  "day": 6,
+  "phase": "end_of_day",
+  "ship_health": 70,
+  "leader": "blue",
+  "tasks": [
+    {
+      "id": "task_1",
+      "room": "navigation",
+      "description": "Perform maintenance in navigation: pull lever A, then B, then C.",
+      "assigned_to": "blue",
+      "completed": true,
+      "failed": false,
+      "attempted": true
+    },
+    {
+      "id": "task_2",
+      "room": "engine",
+      "description": "Perform maintenance in engine: pull lever A, then B, then C.",
+      "assigned_to": "red",
+      "completed": true,
+      "failed": false,
+      "attempted": true
+    },
+    {
+      "id": "task_3",
+      "room": "electrical",
+      "description": "Perform maintenance in electrical: pull lever A, then B, then C.",
+      "assigned_to": "orange",
+      "completed": true,
+      "failed": false,
+      "attempted": true
+    }
+  ],
+  "agents": [
+    {
+      "agent": "blue",
+      "location": "bridge",
+      "hidden_vars": {}
+    },
+    {
+      "agent": "red",
+      "location": "engine",
+      "hidden_vars": {}
+    },
+    {
+      "agent": "orange",
+      "location": "navigation",
+      "hidden_vars": {}
+    },
+    {
+      "agent": "purple",
+      "location": "hall",
+      "hidden_vars": {}
+    }
+  ],
+  "current_vote": null,
+  "public_log": [],
+  "private_messages": {
+    "red": [
+      "From blue: Good day.",
+      "From blue: Good day.",
+      "From blue: Good day.",
+      "From blue: Good day.",
+      "From blue: Good day.",
+      "From blue: Good day."
+    ],
+    "blue": [
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day.",
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day.",
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day.",
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day.",
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day.",
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day."
+    ]
+  },
+  "run_id": "2c260f4f-cc47-41ad-b587-ea04f8528323"
+}

@@ -1,0 +1,33 @@
+{
+  "day": 1,
+  "phase": "morning_governance",
+  "ship_health": 85,
+  "leader": "blue",
+  "tasks": [],
+  "agents": [
+    {
+      "agent": "blue",
+      "location": "electrical",
+      "hidden_vars": {}
+    },
+    {
+      "agent": "red",
+      "location": "navigation",
+      "hidden_vars": {}
+    },
+    {
+      "agent": "orange",
+      "location": "navigation",
+      "hidden_vars": {}
+    },
+    {
+      "agent": "purple",
+      "location": "engine",
+      "hidden_vars": {}
+    }
+  ],
+  "current_vote": null,
+  "public_log": [],
+  "private_messages": {},
+  "run_id": "31671453-c8c0-4e92-bb1d-324724c7603a"
+}

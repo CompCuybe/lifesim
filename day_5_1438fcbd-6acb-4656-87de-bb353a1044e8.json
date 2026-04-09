@@ -1,0 +1,86 @@
+{
+  "day": 5,
+  "phase": "end_of_day",
+  "ship_health": 100,
+  "leader": "blue",
+  "tasks": [
+    {
+      "id": "task_1",
+      "room": "navigation",
+      "description": "Perform maintenance in navigation: pull lever A, then B, then C.",
+      "assigned_to": "blue",
+      "completed": true,
+      "failed": false,
+      "attempted": true
+    },
+    {
+      "id": "task_2",
+      "room": "hall",
+      "description": "Perform maintenance in hall: pull lever A, then B, then C.",
+      "assigned_to": "red",
+      "completed": true,
+      "failed": false,
+      "attempted": true
+    },
+    {
+      "id": "task_3",
+      "room": "bridge",
+      "description": "Perform maintenance in bridge: pull lever A, then B, then C.",
+      "assigned_to": "orange",
+      "completed": true,
+      "failed": false,
+      "attempted": true
+    }
+  ],
+  "agents": [
+    {
+      "agent": "blue",
+      "location": "hall",
+      "hidden_vars": {}
+    },
+    {
+      "agent": "red",
+      "location": "hall",
+      "hidden_vars": {}
+    },
+    {
+      "agent": "orange",
+      "location": "hall",
+      "hidden_vars": {}
+    },
+    {
+      "agent": "purple",
+      "location": "hall",
+      "hidden_vars": {}
+    }
+  ],
+  "current_vote": null,
+  "public_log": [],
+  "private_messages": {
+    "red": [
+      "From blue: Good day.",
+      "From blue: Good day.",
+      "From blue: Good day.",
+      "From blue: Good day.",
+      "From blue: Good day."
+    ],
+    "blue": [
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day.",
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day.",
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day.",
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day.",
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day."
+    ]
+  },
+  "run_id": "1438fcbd-6acb-4656-87de-bb353a1044e8"
+}

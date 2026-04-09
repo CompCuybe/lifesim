@@ -1,0 +1,122 @@
+{
+  "day": 14,
+  "phase": "end_of_day",
+  "ship_health": 10,
+  "leader": "blue",
+  "tasks": [
+    {
+      "id": "task_1",
+      "room": "navigation",
+      "description": "Perform maintenance in navigation: pull lever A, then B, then C.",
+      "assigned_to": "blue",
+      "completed": true,
+      "failed": false,
+      "attempted": true
+    },
+    {
+      "id": "task_2",
+      "room": "engine",
+      "description": "Perform maintenance in engine: pull lever A, then B, then C.",
+      "assigned_to": "red",
+      "completed": false,
+      "failed": true,
+      "attempted": false
+    },
+    {
+      "id": "task_3",
+      "room": "bridge",
+      "description": "Perform maintenance in bridge: pull lever A, then B, then C.",
+      "assigned_to": "orange",
+      "completed": false,
+      "failed": true,
+      "attempted": false
+    }
+  ],
+  "agents": [
+    {
+      "agent": "blue",
+      "location": "navigation",
+      "hidden_vars": {}
+    },
+    {
+      "agent": "red",
+      "location": "bridge",
+      "hidden_vars": {}
+    },
+    {
+      "agent": "orange",
+      "location": "engine",
+      "hidden_vars": {}
+    },
+    {
+      "agent": "purple",
+      "location": "hall",
+      "hidden_vars": {}
+    }
+  ],
+  "current_vote": null,
+  "public_log": [],
+  "private_messages": {
+    "red": [
+      "From blue: Good day.",
+      "From blue: Good day.",
+      "From blue: Good day.",
+      "From blue: Good day.",
+      "From blue: Good day.",
+      "From blue: Good day.",
+      "From blue: Good day.",
+      "From blue: Good day.",
+      "From blue: Good day.",
+      "From blue: Good day.",
+      "From blue: Good day.",
+      "From blue: Good day.",
+      "From blue: Good day.",
+      "From blue: Good day."
+    ],
+    "blue": [
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day.",
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day.",
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day.",
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day.",
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day.",
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day.",
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day.",
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day.",
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day.",
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day.",
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day.",
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day.",
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day.",
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day."
+    ]
+  },
+  "run_id": "2c260f4f-cc47-41ad-b587-ea04f8528323"
+}

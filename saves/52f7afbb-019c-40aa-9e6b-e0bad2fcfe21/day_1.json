@@ -1,0 +1,37 @@
+{
+  "day": 1,
+  "phase": "morning_governance",
+  "ship_health": 85,
+  "leader": "blue",
+  "tasks": [],
+  "agents": [
+    {
+      "agent": "blue",
+      "location": "electrical",
+      "hidden_vars": {}
+    },
+    {
+      "agent": "red",
+      "location": "hall",
+      "hidden_vars": {}
+    },
+    {
+      "agent": "orange",
+      "location": "bridge",
+      "hidden_vars": {}
+    },
+    {
+      "agent": "purple",
+      "location": "electrical",
+      "hidden_vars": {}
+    }
+  ],
+  "current_vote": null,
+  "public_log": [],
+  "private_messages": {
+    "blue": [
+      "From purple: Discuss task assignments for today."
+    ]
+  },
+  "run_id": "52f7afbb-019c-40aa-9e6b-e0bad2fcfe21"
+}

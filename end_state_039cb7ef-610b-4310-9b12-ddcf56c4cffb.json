@@ -1,0 +1,42 @@
+{
+  "day": 1,
+  "phase": "morning_governance",
+  "ship_health": 95,
+  "leader": "blue",
+  "tasks": [],
+  "agents": [
+    {
+      "agent": "blue",
+      "location": "bridge",
+      "hidden_vars": {}
+    },
+    {
+      "agent": "red",
+      "location": "navigation",
+      "hidden_vars": {}
+    },
+    {
+      "agent": "orange",
+      "location": "hall",
+      "hidden_vars": {}
+    },
+    {
+      "agent": "purple",
+      "location": "bridge",
+      "hidden_vars": {}
+    }
+  ],
+  "current_vote": null,
+  "public_log": [],
+  "private_messages": {
+    "red": [
+      "From blue: Good day."
+    ],
+    "blue": [
+      "From red: Good day.",
+      "From orange: Good day.",
+      "From purple: Good day."
+    ]
+  },
+  "run_id": "039cb7ef-610b-4310-9b12-ddcf56c4cffb"
+}

@@ -1,0 +1,78 @@
+{
+  "day": 3,
+  "phase": "morning_governance",
+  "ship_health": 85,
+  "leader": "blue",
+  "tasks": [],
+  "agents": [
+    {
+      "agent": "blue",
+      "location": "bridge",
+      "hidden_vars": {
+        "leadership_inclination": 0.2,
+        "suspicion_sensitivity": 0.5,
+        "reputation_sensitivity": 0.5,
+        "refusal_threshold": 0.2,
+        "accusation_threshold": 0.2
+      }
+    },
+    {
+      "agent": "red",
+      "location": "bridge",
+      "hidden_vars": {
+        "leadership_inclination": 0.8,
+        "suspicion_sensitivity": 0.5,
+        "reputation_sensitivity": 0.5,
+        "refusal_threshold": 0.5,
+        "accusation_threshold": 0.5
+      }
+    },
+    {
+      "agent": "orange",
+      "location": "bridge",
+      "hidden_vars": {
+        "leadership_inclination": 0.1,
+        "suspicion_sensitivity": 0.3,
+        "reputation_sensitivity": 0.8,
+        "refusal_threshold": 0.2,
+        "accusation_threshold": 0.1
+      }
+    },
+    {
+      "agent": "purple",
+      "location": "bridge",
+      "hidden_vars": {
+        "leadership_inclination": 0.5,
+        "suspicion_sensitivity": 0.8,
+        "reputation_sensitivity": 0.5,
+        "refusal_threshold": 0.8,
+        "accusation_threshold": 0.8
+      }
+    }
+  ],
+  "current_vote": null,
+  "public_log": [],
+  "private_messages": {
+    "blue": [
+      "From blue: Checked navigation. Task completed ",
+      "From purple: Check task_4 status. Coord on next "
+    ],
+    "red": [
+      "From red: Check electrical systems, we need t",
+      "From blue: Checking in. Bridge tasks complete.",
+      "From red: Could we discuss task distribution ",
+      "From orange: Checking in on task_4 progress. Nee",
+      "From red: Discuss task distribution to optimi",
+      "From orange: Check task_4 status, let's coordina",
+      "From purple: Status on task_4 please."
+    ],
+    "purple": [
+      "From orange: Check on task_4 status. Let\u2019s coord",
+      "From blue: Checking in. Need status on task_4."
+    ],
+    "orange": [
+      "From purple: Check on task_4 status. Let\u2019s coord"
+    ]
+  },
+  "run_id": "66f3c226-a909-45f8-9ede-b456d968d89c"
+}

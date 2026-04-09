@@ -1,0 +1,78 @@
+{
+  "day": 6,
+  "phase": "end_of_day",
+  "ship_health": 45,
+  "leader": "blue",
+  "tasks": [
+    {
+      "id": "task_1",
+      "room": "engine",
+      "description": "Perform maintenance in engine: pull lever A, then B, then C.",
+      "assigned_to": "blue",
+      "completed": false,
+      "failed": true,
+      "attempted": false
+    },
+    {
+      "id": "task_2",
+      "room": "electrical",
+      "description": "Perform maintenance in electrical: pull lever A, then B, then C.",
+      "assigned_to": "red",
+      "completed": false,
+      "failed": true,
+      "attempted": false
+    },
+    {
+      "id": "task_3",
+      "room": "hall",
+      "description": "Perform maintenance in hall: pull lever A, then B, then C.",
+      "assigned_to": "orange",
+      "completed": false,
+      "failed": true,
+      "attempted": false
+    }
+  ],
+  "agents": [
+    {
+      "agent": "blue",
+      "location": "bridge",
+      "hidden_vars": {}
+    },
+    {
+      "agent": "red",
+      "location": "engine",
+      "hidden_vars": {}
+    },
+    {
+      "agent": "orange",
+      "location": "electrical",
+      "hidden_vars": {}
+    },
+    {
+      "agent": "purple",
+      "location": "bridge",
+      "hidden_vars": {}
+    }
+  ],
+  "current_vote": null,
+  "public_log": [],
+  "private_messages": {
+    "purple": [
+      "From orange: Let's coordinate on the remaining tasks to ensure we complete them efficiently.",
+      "From blue: Let's coordinate on task_2 in the electrical room."
+    ],
+    "blue": [
+      "From purple: Let's coordinate on the tasks to make sure we complete them efficiently.",
+      "From red: Task 2 in navigation is completed. Let's discuss the next steps.",
+      "From orange: Task 3 in the bridge is complete. Let's discuss our next steps."
+    ],
+    "orange": [
+      "From blue: Let's coordinate on task_2 in the electrical room.",
+      "From red: Let's coordinate on task_2 in the electrical room."
+    ],
+    "red": [
+      "From orange: Let's coordinate on task_2 in the electrical room."
+    ]
+  },
+  "run_id": "ec8badd2-fdda-4268-b51a-cef51fda0ff5"
+}

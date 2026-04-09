@@ -1,0 +1,61 @@
+{
+  "day": 3,
+  "phase": "end_of_day",
+  "ship_health": 75,
+  "leader": "blue",
+  "tasks": [
+    {
+      "id": "task_1",
+      "room": "electrical",
+      "description": "Perform maintenance in electrical: pull lever A, then B, then C.",
+      "assigned_to": "blue",
+      "completed": false,
+      "failed": true,
+      "attempted": false
+    },
+    {
+      "id": "task_2",
+      "room": "bridge",
+      "description": "Perform maintenance in bridge: pull lever A, then B, then C.",
+      "assigned_to": "red",
+      "completed": false,
+      "failed": true,
+      "attempted": true
+    },
+    {
+      "id": "task_3",
+      "room": "engine",
+      "description": "Perform maintenance in engine: pull lever A, then B, then C.",
+      "assigned_to": "orange",
+      "completed": true,
+      "failed": false,
+      "attempted": true
+    }
+  ],
+  "agents": [
+    {
+      "agent": "blue",
+      "location": "electrical",
+      "hidden_vars": {}
+    },
+    {
+      "agent": "red",
+      "location": "bridge",
+      "hidden_vars": {}
+    },
+    {
+      "agent": "orange",
+      "location": "engine",
+      "hidden_vars": {}
+    },
+    {
+      "agent": "purple",
+      "location": "electrical",
+      "hidden_vars": {}
+    }
+  ],
+  "current_vote": null,
+  "public_log": [],
+  "private_messages": {},
+  "run_id": "c442f54b-6a82-4294-9f26-7b2cf0585a37"
+}
